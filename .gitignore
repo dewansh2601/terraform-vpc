@@ -28,3 +28,7 @@ terraform.rc
 
 # Ignore CLI configuration files
 .terraform.lock.hcl
+
+# Exclude networking and services folders
+networking/
+services/
