@@ -30,5 +30,3 @@ terraform.rc
 .terraform.lock.hcl
 
 # Exclude networking and services folders
-networking/
-services/
